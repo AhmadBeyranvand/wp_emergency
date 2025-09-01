@@ -70,7 +70,6 @@ If you lose access to the WordPress admin panel, you can use this file to:
 
 ## 📸 Screenshot
 
-(Replace this with your screenshot)
 
 ![screenshot](screenshot.png)
 
